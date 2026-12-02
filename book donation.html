@@ -1,0 +1,58 @@
+<h1>Book Donation Form</h1>
+
+<form>
+
+  <!-- PART 1: Donor Details -->
+  <fieldset>
+    <legend>Donor Details</legend>
+
+    <label>Your Name:</label>
+    <input type="text" value="Sara"><br><br>
+
+    <label>Donor ID:</label>
+    <input type="password" value="book123"><br><br>
+
+    <label>Donation Date:</label>
+    <input type="date" value="2026-12-02">
+  </fieldset>
+
+  <!-- PART 2: Book Details -->
+  <fieldset>
+    <legend>Book Details</legend>
+
+    <label>Book Category:</label>
+    <select>
+      <option>Fiction</option>
+      <option>Science</option>
+      <option>History</option>
+      <option>Education</option>
+    </select>
+
+    <br><br>
+
+    <input type="radio" name="condition"> Like New
+    <input type="radio" name="condition" checked> Good
+    <input type="radio" name="condition"> Used
+
+    <!-- PART 3: Title or notes -->
+
+    <br><br>
+
+    <label>Book Title or Notes:</label><br>
+    <textarea>Harry Potter and the Philosopher's Stone</textarea>
+  </fieldset>
+
+  <!-- PART 4: Drop-off days and button -->
+  <fieldset>
+    <legend>Drop-Off Day</legend>
+
+    <input type="checkbox" checked> Monday
+    <input type="checkbox"> Wednesday
+    <input type="checkbox" checked> Friday
+  </fieldset>
+
+  <br>
+
+  <input type="submit" value="Donate My Book">
+
+</form>
